@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: keen-rahul-243c76cdb9-srv
+spec:
+  selector:
+    app: keen-rahul-243c76cdb9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
